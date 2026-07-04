@@ -4136,7 +4136,7 @@ const Enum2Val_st _e2v_WinError[] =
 	ITC_NAMEPAIR(UI_E_TIME_BEFORE_LAST_UPDATE), // (0x802A0109L)
 	ITC_NAMEPAIR(UI_E_TIMER_CLIENT_ALREADY_CONNECTED), // (0x802A010AL)
 };
-const int N_e2v_WinError = ARRAYSIZE(_e2v_WinError);
+const int N_e2v_WinError = ARRAY_SIZE(_e2v_WinError);
 const CInterpretConst& WinError()
 {
 	static const CInterpretConst WinError(_e2v_WinError, ITCF_SINT);

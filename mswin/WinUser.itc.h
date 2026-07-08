@@ -175,6 +175,9 @@ namespace itc {
 
 // More ctor reference: My evclip 20250411.v1
 
+// Supply some undocumented WM_xxx
+#define WM_SYSTIMER 0x118
+
 
 ///////////////////////////////////////////////////////////////////////////
 // WM_xxx : Windows GUI messages , VS2010
@@ -323,6 +326,8 @@ const Enum2Val_st _e2v_WM_xxx[] =
 	ITC_NAMEPAIR(WM_VSCROLL), // 0x0115
 	ITC_NAMEPAIR(WM_INITMENU), // 0x0116
 	ITC_NAMEPAIR(WM_INITMENUPOPUP), // 0x0117
+	
+	ITC_NAMEPAIR(WM_SYSTIMER), // 0x118
 
 #if(WINVER >= 0x0601)
 	ITC_NAMEPAIR(WM_GESTURE), // 0x0119

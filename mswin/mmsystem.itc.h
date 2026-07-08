@@ -34,6 +34,9 @@ extern const CInterpretConst& MIXERR_xxx();
 extern const CInterpretConst& MCI_NOTIFY_xxx();
 
 extern const CInterpretConst& MM_xxx_winmsg();
+extern const Enum2Val_st _e2v_MM_xxx_winmsg[];
+extern const int N_e2v_MM_xxx_winmsg;
+
 
 
 } // namespace itc
@@ -233,13 +236,13 @@ ITC_MAKE_OBJECT(MIXERR_xxx, _e2v_MIXERR_xxx, ITCF_SINT)
 
 ITC_MAKE_OBJECT(MmsystemError,
 	new Enum2Val_merge(
-		_e2v_MMSYSERR_xxx, ARRAYSIZE(_e2v_MMSYSERR_xxx),
-		_e2v_WAVERR_xxx, ARRAYSIZE(_e2v_WAVERR_xxx),
-		_e2v_MIDIERR_xxx, ARRAYSIZE(_e2v_MIDIERR_xxx),
-		_e2v_TIMERR_xxx, ARRAYSIZE(_e2v_TIMERR_xxx),
-		_e2v_JOYERR_xxx, ARRAYSIZE(_e2v_JOYERR_xxx),
-		_e2v_MCIERR_xxx, ARRAYSIZE(_e2v_MCIERR_xxx),
-		_e2v_MIXERR_xxx, ARRAYSIZE(_e2v_MIXERR_xxx),
+		_e2v_MMSYSERR_xxx, ARRAY_SIZE(_e2v_MMSYSERR_xxx),
+		_e2v_WAVERR_xxx, ARRAY_SIZE(_e2v_WAVERR_xxx),
+		_e2v_MIDIERR_xxx, ARRAY_SIZE(_e2v_MIDIERR_xxx),
+		_e2v_TIMERR_xxx, ARRAY_SIZE(_e2v_TIMERR_xxx),
+		_e2v_JOYERR_xxx, ARRAY_SIZE(_e2v_JOYERR_xxx),
+		_e2v_MCIERR_xxx, ARRAY_SIZE(_e2v_MCIERR_xxx),
+		_e2v_MIXERR_xxx, ARRAY_SIZE(_e2v_MIXERR_xxx),
 		nullptr, 0) // this Enum2Val_merge object will not be deleted, by design
 	, ITCF_SINT
 	)
@@ -283,20 +286,21 @@ const Enum2Val_st _e2v_MM_xxx_winmsg[] =
 	ITC_NAMEPAIR(MM_MOM_OPEN        ), // 0x3C7           /* MIDI output */
 	ITC_NAMEPAIR(MM_MOM_CLOSE       ), // 0x3C8
 	ITC_NAMEPAIR(MM_MOM_DONE        ), // 0x3C9
-	ITC_NAMEPAIR(MM_DRVM_OPEN       ), //0x3D0           /* installable drivers */
-	ITC_NAMEPAIR(MM_DRVM_CLOSE      ), //0x3D1
-	ITC_NAMEPAIR(MM_DRVM_DATA       ), //0x3D2
-	ITC_NAMEPAIR(MM_DRVM_ERROR      ), //0x3D3
+	ITC_NAMEPAIR(MM_DRVM_OPEN       ), // 0x3D0           /* installable drivers */
+	ITC_NAMEPAIR(MM_DRVM_CLOSE      ), // 0x3D1
+	ITC_NAMEPAIR(MM_DRVM_DATA       ), // 0x3D2
+	ITC_NAMEPAIR(MM_DRVM_ERROR      ), // 0x3D3
 	ITC_NAMEPAIR(MM_STREAM_OPEN     ), // 0x3D4
 	ITC_NAMEPAIR(MM_STREAM_CLOSE    ), // 0x3D5
 	ITC_NAMEPAIR(MM_STREAM_DONE     ), // 0x3D6
 	ITC_NAMEPAIR(MM_STREAM_ERROR    ), // 0x3D7
 	ITC_NAMEPAIR(MM_MOM_POSITIONCB  ), // 0x3CA           /* Callback for MEVT_POSITIONCB */
 	ITC_NAMEPAIR(MM_MCISIGNAL       ), // 0x3CB
-	ITC_NAMEPAIR(MM_MIM_MOREDATA    ), //  0x3CC          /* MIM_DONE w/ pending events */
+	ITC_NAMEPAIR(MM_MIM_MOREDATA    ), // 0x3CC           /* MIM_DONE w/ pending events */
 	ITC_NAMEPAIR(MM_MIXM_LINE_CHANGE), //     0x3D0       /* mixer line change notify */
 	ITC_NAMEPAIR(MM_MIXM_CONTROL_CHANGE), //  0x3D1       /* mixer control change notify */
 };
+const int N_e2v_MM_xxx_winmsg = ARRAY_SIZE(_e2v_MM_xxx_winmsg);
 ITC_MAKE_OBJECT(MM_xxx_winmsg, _e2v_MM_xxx_winmsg, ITCF_HEX2B)
 
 

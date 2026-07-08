@@ -1,5 +1,7 @@
-#ifndef CHHI__WinUser_h_20260223_
-#define CHHI__WinUser_h_20260223_
+#ifndef __itc__WinUser_h_
+#define __itc__WinUser_h_
+#define __itc__WinUser_h_created_ 20260223
+#define __itc__WinUser_h_updated_ 20260708
 
 #include <InterpretConst.h>
 
@@ -110,7 +112,6 @@ const SingleBit2Val_st _b2v_WS_EX_xxx[] =
 
 extern const Enum2Val_st _e2v_WM_xxx[];
 extern const int N_e2v_WM_xxx;
-
 extern const CInterpretConst& WM_xxx();
 
 extern const CInterpretConst& VK_xxx();
@@ -496,7 +497,7 @@ const Enum2Val_st _e2v_WM_xxx[] =
 	ITC_NAMEPAIR(WM_PENWINLAST), // 0x038F
 
 };
-const int N_e2v_WM_xxx = ARRAYSIZE(_e2v_WM_xxx);
+const int N_e2v_WM_xxx = ARRAY_SIZE(_e2v_WM_xxx);
 ITC_MAKE_OBJECT(WM_xxx, _e2v_WM_xxx, ITCF_HEX1B)
 
 ///////////////////////////////////////////////////////////////////////////
@@ -919,14 +920,14 @@ const SingleBit2Val_st _b2v_WS_xxx_Static[] =
 
 const EnumGroup_st _egs_WS_xxx_Static[] =
 {
-	{ SS_TYPEMASK,     _e2v_WS_xxx_Static_TYPE, ARRAYSIZE(_e2v_WS_xxx_Static_TYPE) },
-	{ SS_ELLIPSISMASK, _e2v_WS_xxx_Static_ELLIPSIS, ARRAYSIZE(_e2v_WS_xxx_Static_ELLIPSIS) },
+	{ SS_TYPEMASK,     _e2v_WS_xxx_Static_TYPE, ARRAY_SIZE(_e2v_WS_xxx_Static_TYPE) },
+	{ SS_ELLIPSISMASK, _e2v_WS_xxx_Static_ELLIPSIS, ARRAY_SIZE(_e2v_WS_xxx_Static_ELLIPSIS) },
 };
 ITC_MAKE_OBJECT(WS_xxx_Static, 
 	ITCF_HEX4B, 
-	_egs_WS_xxx_Static, ARRAYSIZE(_egs_WS_xxx_Static),
-	_b2v_WS_xxx_Static, ARRAYSIZE(_b2v_WS_xxx_Static),     // 8 bits
-	_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd), // 17 bits
+	_egs_WS_xxx_Static, ARRAY_SIZE(_egs_WS_xxx_Static),
+	_b2v_WS_xxx_Static, ARRAY_SIZE(_b2v_WS_xxx_Static),     // 8 bits
+	_b2v_WS_xxx_childwnd, ARRAY_SIZE(_b2v_WS_xxx_childwnd), // 17 bits
 	nullptr, 0)
 // -- Chj memo:
 // For a "static"-class(or "button"-class etc) window, high 16-bits of it window-style
@@ -966,8 +967,8 @@ const SingleBit2Val_st _b2v_WS_xxx_Edit[] =
 };
 ITC_MAKE_OBJECT(WS_xxx_Edit,
 	ITCF_HEX4B,
-	_b2v_WS_xxx_Edit, ARRAYSIZE(_b2v_WS_xxx_Edit),
-	_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd), // 17 bits
+	_b2v_WS_xxx_Edit, ARRAY_SIZE(_b2v_WS_xxx_Edit),
+	_b2v_WS_xxx_childwnd, ARRAY_SIZE(_b2v_WS_xxx_childwnd), // 17 bits
 	nullptr, 0)
 
 //
@@ -1014,13 +1015,13 @@ const SingleBit2Val_st b2v_WS_xxx_Button[] =
 
 const EnumGroup_st _egs_WS_xxx_Button[] =
 {
-	{ BS_TYPEMASK, _e2v_WS_xxx_Button_TYPE, ARRAYSIZE(_e2v_WS_xxx_Button_TYPE) },
+	{ BS_TYPEMASK, _e2v_WS_xxx_Button_TYPE, ARRAY_SIZE(_e2v_WS_xxx_Button_TYPE) },
 };
 ITC_MAKE_OBJECT(WS_xxx_Button, 
 	ITCF_HEX4B,
-	_egs_WS_xxx_Button, ARRAYSIZE(_egs_WS_xxx_Button),
-	b2v_WS_xxx_Button, ARRAYSIZE(b2v_WS_xxx_Button),     // 10 bits
-	_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd), // 17 bits
+	_egs_WS_xxx_Button, ARRAY_SIZE(_egs_WS_xxx_Button),
+	b2v_WS_xxx_Button, ARRAY_SIZE(b2v_WS_xxx_Button),     // 10 bits
+	_b2v_WS_xxx_childwnd, ARRAY_SIZE(_b2v_WS_xxx_childwnd), // 17 bits
 	nullptr, 0)
 
 //
@@ -1048,8 +1049,8 @@ const SingleBit2Val_st _b2v_WS_xxx_ListBox[] =
 };
 ITC_MAKE_OBJECT(WS_xxx_ListBox,
 	ITCF_HEX4B,
-	_b2v_WS_xxx_ListBox,  ARRAYSIZE(_b2v_WS_xxx_ListBox),  // 16 bits
-	_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd), // 17 bits
+	_b2v_WS_xxx_ListBox,  ARRAY_SIZE(_b2v_WS_xxx_ListBox),  // 16 bits
+	_b2v_WS_xxx_childwnd, ARRAY_SIZE(_b2v_WS_xxx_childwnd), // 17 bits
 	nullptr, 0)
 
 //
@@ -1074,8 +1075,8 @@ const SingleBit2Val_st _b2v_WS_xxx_ComboBox[] =
 };
 ITC_MAKE_OBJECT(WS_xxx_ComboBox,
 	ITCF_HEX4B, 
-	_b2v_WS_xxx_ComboBox, ARRAYSIZE(_b2v_WS_xxx_ComboBox), // 12 bits
-	_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd), // 17 bits
+	_b2v_WS_xxx_ComboBox, ARRAY_SIZE(_b2v_WS_xxx_ComboBox), // 12 bits
+	_b2v_WS_xxx_childwnd, ARRAY_SIZE(_b2v_WS_xxx_childwnd), // 17 bits
 	nullptr, 0)
 
 //
@@ -1191,7 +1192,7 @@ const SingleBit2Val_st _b2v_DesktopRight[] =
 };
 ITC_MAKE_OBJECT(DesktopRights,
 	ITCF_HEX1B,
-	_b2v_DesktopRight, ARRAYSIZE(_b2v_DesktopRight),  
+	_b2v_DesktopRight, ARRAY_SIZE(_b2v_DesktopRight),  
 	_b2v_StandardRight, N_b2v_StandardRight,
 	_b2v_GenericRight, N_b2v_GenericRight,
 	nullptr, 0)
@@ -1211,7 +1212,7 @@ const SingleBit2Val_st _b2v_WinstationRight[] =
 };
 ITC_MAKE_OBJECT(WinstationRights, 
 	ITCF_HEX1B,
-	_b2v_WinstationRight, ARRAYSIZE(_b2v_WinstationRight),  
+	_b2v_WinstationRight, ARRAY_SIZE(_b2v_WinstationRight),  
 	_b2v_StandardRight, N_b2v_StandardRight,
 	_b2v_GenericRight, N_b2v_GenericRight,
 	nullptr, 0)
@@ -1259,7 +1260,7 @@ const Enum2Val_st _e2v_EM_xxx[] =
 	ITC_NAMEPAIR(EM_SETIMESTATUS        ),  // 0x00D8
 	ITC_NAMEPAIR(EM_GETIMESTATUS        ),  // 0x00D9
 };
-const int N_e2v_EM_xxx = ARRAYSIZE(_e2v_EM_xxx);
+const int N_e2v_EM_xxx = ARRAY_SIZE(_e2v_EM_xxx);
 ITC_MAKE_OBJECT(EM_xxx, _e2v_WM_xxx, _e2v_EM_xxx, ITCF_HEX2B)
 
 
@@ -1277,7 +1278,7 @@ const Enum2Val_st _e2v_BM_xxx[] =
 	ITC_NAMEPAIR(BM_SETDONTCLICK   ),  // 0x00F8
 #endif
 };
-const int N_e2v_BM_xxx = ARRAYSIZE(_e2v_BM_xxx);
+const int N_e2v_BM_xxx = ARRAY_SIZE(_e2v_BM_xxx);
 ITC_MAKE_OBJECT(BM_xxx, _e2v_WM_xxx, _e2v_BM_xxx, ITCF_HEX2B)
 
 

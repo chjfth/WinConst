@@ -147,6 +147,7 @@ extern const Enum2Val_st _e2v_BM_xxx[];
 extern const int N_e2v_BM_xxx;
 extern const CInterpretConst& BM_xxx(); // Button messages
 
+extern const CInterpretConst& DLGC_xxx(); // WM_GETDLGCODE return value
 
 
 } // namespace itc
@@ -1286,6 +1287,23 @@ const Enum2Val_st _e2v_BM_xxx[] =
 const int N_e2v_BM_xxx = ARRAY_SIZE(_e2v_BM_xxx);
 ITC_MAKE_OBJECT(BM_xxx, _e2v_WM_xxx, _e2v_BM_xxx, ITCF_HEX2B)
 
+
+const SingleBit2Val_st _b2v_DLGC_xxx[] =
+{
+	ITC_NAMEPAIR(DLGC_WANTARROWS), // 0x0001      /* Control wants arrow keys         */
+	ITC_NAMEPAIR(DLGC_WANTTAB), // 0x0002      /* Control wants tab keys           */
+	ITC_NAMEPAIR(DLGC_WANTALLKEYS), // 0x0004      /* Control wants all keys           */
+//	ITC_NAMEPAIR(DLGC_WANTMESSAGE), // 0x0004      /* Pass message to control          */
+	ITC_NAMEPAIR(DLGC_HASSETSEL), // 0x0008      /* Understands EM_SETSEL message    */
+	ITC_NAMEPAIR(DLGC_DEFPUSHBUTTON), // 0x0010      /* Default pushbutton               */
+	ITC_NAMEPAIR(DLGC_UNDEFPUSHBUTTON), //  0x0020     /* Non-default pushbutton           */
+	ITC_NAMEPAIR(DLGC_RADIOBUTTON), // 0x0040      /* Radio button                     */
+	ITC_NAMEPAIR(DLGC_WANTCHARS), // 0x0080      /* Want WM_CHAR messages            */
+	ITC_NAMEPAIR(DLGC_STATIC), // 0x0100      /* Static item: don't include       */
+	ITC_NAMEPAIR(DLGC_BUTTON), // 0x2000      /* Button item: can be checked      */
+};
+const int N_b2v_DLGC_xxx = ARRAY_SIZE(_b2v_DLGC_xxx);
+ITC_MAKE_OBJECT(DLGC_xxx, _b2v_DLGC_xxx, ITCF_HEX1B)
 
 
 } // namespace itc

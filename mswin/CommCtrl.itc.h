@@ -1,5 +1,7 @@
-#ifndef CHHI__CommCtrl_h_20260225_
-#define CHHI__CommCtrl_h_20260225_
+#ifndef __itc__CommCtrl_h_
+#define __itc__CommCtrl_h_
+#define __itc__CommCtrl_h_created_ 20260225
+#define __itc__CommCtrl_h_updated_ 20261211
 
 #include <InterpretConst.h>
 
@@ -104,15 +106,12 @@ const EnumGroup_st _egs_WS_xxx_SysListView32[] =
 	{ LVS_TYPEMASK,  _e2v_WS_xxx_SysListView32_TYPE,  ARRAYSIZE(_e2v_WS_xxx_SysListView32_TYPE)  },
 	{ LVS_ALIGNMASK, _e2v_WS_xxx_SysListView32_ALIGN, ARRAYSIZE(_e2v_WS_xxx_SysListView32_ALIGN) },
 };
-const CInterpretConst& WS_xxx_SysListView32()
-{
-	static const CInterpretConst sobj(ITCF_HEX4B,
-		_egs_WS_xxx_SysListView32, ARRAYSIZE(_egs_WS_xxx_SysListView32),
-		_b2v_WS_xxx_SysListView32, ARRAYSIZE(_b2v_WS_xxx_SysListView32), 
-		_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd),
-		nullptr, 0);
-	return sobj;
-}
+ITC_MAKE_OBJECT(WS_xxx_SysListView32,
+	ITCF_HEX4B,
+	_egs_WS_xxx_SysListView32, ARRAYSIZE(_egs_WS_xxx_SysListView32),
+	_b2v_WS_xxx_SysListView32, ARRAYSIZE(_b2v_WS_xxx_SysListView32), 
+	_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd),
+	nullptr, 0)
 
 
 // Extended-style for "SysListView32"
@@ -156,11 +155,7 @@ const SingleBit2Val_st _b2v_LVS_EX_xxx[] =
 	ITC_NAMEPAIR(LVS_EX_COLUMNOVERFLOW),   // 0x80000000
 //#endif
 };
-const CInterpretConst& LVS_EX_xxx()
-{
-	static const CInterpretConst sobj(_b2v_LVS_EX_xxx, ITCF_HEX4B);
-	return sobj;
-}
+ITC_MAKE_OBJECT(LVS_EX_xxx, _b2v_LVS_EX_xxx, ITCF_HEX4B)
 
 
 //
@@ -189,14 +184,11 @@ const SingleBit2Val_st _b2v_WS_xxx_SysTreeView32[] =
 
 	ITC_NAMEPAIR(TVS_NOHSCROLL),           // 0x8000  // TVS_NOSCROLL overrides this
 };
-const CInterpretConst& WS_xxx_SysTreeView32()
-{
-	static const CInterpretConst sobj(ITCF_HEX4B,
-		_b2v_WS_xxx_SysTreeView32, ARRAYSIZE(_b2v_WS_xxx_SysTreeView32),
-		_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd),
-		nullptr, 0);
-	return sobj;
-}
+ITC_MAKE_OBJECT(WS_xxx_SysTreeView32,
+	ITCF_HEX4B,
+	_b2v_WS_xxx_SysTreeView32, ARRAYSIZE(_b2v_WS_xxx_SysTreeView32),
+	_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd),
+	nullptr, 0)
 
 
 // Extended-style for "SysTreeView32"
@@ -216,11 +208,7 @@ const SingleBit2Val_st _b2v_TVS_EX_xxx[] =
 	ITC_NAMEPAIR(TVS_EX_DRAWIMAGEASYNC),       // 0x0400
 //#endif
 };
-const CInterpretConst& TVS_EX_xxx()
-{
-	static const CInterpretConst sobj(_b2v_TVS_EX_xxx, ITCF_HEX4B);
-	return sobj;
-}
+ITC_MAKE_OBJECT(TVS_EX_xxx, _b2v_TVS_EX_xxx, ITCF_HEX4B)
 
 
 //
@@ -240,22 +228,17 @@ const SingleBit2Val_st _b2v_WS_xxx_tooltips_class32[] =
 	ITC_NAMEPAIR(TTS_USEVISUALSTYLE),      // 0x100  // Use themed hyperlinks
 //#endif
 };
-const CInterpretConst& WS_xxx_tooltips_class32_toplevel()
-{
-	static const CInterpretConst sobj(ITCF_HEX4B,
-		_b2v_WS_xxx_tooltips_class32, ARRAYSIZE(_b2v_WS_xxx_tooltips_class32),
-		_b2v_WS_xxx_toplevel, ARRAYSIZE(_b2v_WS_xxx_childwnd),
-		nullptr, 0);
-	return sobj;
-}
-const CInterpretConst& WS_xxx_tooltips_class32_childwnd()
-{
-	static const CInterpretConst sobj(ITCF_HEX4B,
-		_b2v_WS_xxx_tooltips_class32, ARRAYSIZE(_b2v_WS_xxx_tooltips_class32),
-		_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd),
-		nullptr, 0);
-	return sobj;
-}
+ITC_MAKE_OBJECT(WS_xxx_tooltips_class32_toplevel,
+	ITCF_HEX4B,
+	_b2v_WS_xxx_tooltips_class32, ARRAYSIZE(_b2v_WS_xxx_tooltips_class32),
+	_b2v_WS_xxx_toplevel, ARRAYSIZE(_b2v_WS_xxx_toplevel),
+	nullptr, 0)
+
+ITC_MAKE_OBJECT(WS_xxx_tooltips_class32_childwnd,
+	ITCF_HEX4B,
+	_b2v_WS_xxx_tooltips_class32, ARRAYSIZE(_b2v_WS_xxx_tooltips_class32),
+	_b2v_WS_xxx_childwnd, ARRAYSIZE(_b2v_WS_xxx_childwnd),
+	nullptr, 0)
 
 
 //
@@ -291,11 +274,7 @@ const Enum2Val_st _e2v_NM_xxx_Generic[] =
 	ITC_NAMEPAIR(NM_CUSTOMTEXT          ), // -24
 //	ITC_NAMEPAIR(NM_TVSTATEIMAGECHANGING), // -24 (looks not generic)
 };
-const CInterpretConst& NM_xxx_Generic()
-{
-	static const CInterpretConst sobj(_e2v_NM_xxx_Generic, ITCF_SINT);
-	return sobj;
-}
+ITC_MAKE_OBJECT(NM_xxx_Generic, _e2v_NM_xxx_Generic, ITCF_SINT)
 
 
 // + ListView NM_xxx
@@ -342,19 +321,14 @@ const Enum2Val_st _e2v_LVN_xxx[]=
 	ITC_NAMEPAIR(LVN_GETEMPTYMARKUP), // -187
 #endif
 };
-const CInterpretConst& LVN_xxx()
-{
-	static const CInterpretConst sobj(
-		new Enum2Val_merge(
-			_e2v_NM_xxx_Generic,  ARRAYSIZE(_e2v_NM_xxx_Generic),
-			_e2v_LVN_xxx, ARRAYSIZE(_e2v_LVN_xxx),
-			nullptr, 0
+ITC_MAKE_OBJECT_NOW(LVN_xxx, //[2026-12-11] ITC_MAKE_OBJECT_NOW: MemDust requirement 
+	new Enum2Val_merge(
+		_e2v_NM_xxx_Generic,  ARRAYSIZE(_e2v_NM_xxx_Generic),
+		_e2v_LVN_xxx, ARRAYSIZE(_e2v_LVN_xxx),
+		nullptr, 0
 		) // this Enum2Val_merge object will not be deleted, by design
-		, ITCF_SINT
-	); 
-	return sobj;
-}
-// old name NM_xxx_ListView
+	, ITCF_SINT
+	) // old name NM_xxx_ListView
 
 
 // Tooltip, TOOLINFO.uFlags :
@@ -370,11 +344,8 @@ const SingleBit2Val_st _b2v_TTF_xxx[] =
 	ITC_NAMEPAIR(TTF_PARSELINKS), //          0x1000
 	ITC_NAMEPAIR(TTF_DI_SETITEM), //          0x8000       // valid only on the TTN_NEEDTEXT callback
 };
-const CInterpretConst& TTF_xxx()
-{
-	static const CInterpretConst sobj(_b2v_TTF_xxx, ITCF_HEX2B);
-	return sobj;
-}
+ITC_MAKE_OBJECT(TTF_xxx, _b2v_TTF_xxx, ITCF_HEX2B)
+
 
 const Enum2Val_st _e2v_TTN_xxx[] =
 {
@@ -384,11 +355,8 @@ const Enum2Val_st _e2v_TTN_xxx[] =
 	ITC_NAMEPAIR(TTN_POP), //              (TTN_FIRST - 2)
 	ITC_NAMEPAIR(TTN_LINKCLICK), //        (TTN_FIRST - 3)
 };
-const CInterpretConst& TTN_xxx()
-{
-	static const CInterpretConst sobj(_e2v_TTN_xxx, _e2v_NM_xxx_Generic, ITCF_SINT);
-	return sobj;
-}
+ITC_MAKE_OBJECT(TTN_xxx, _e2v_TTN_xxx, _e2v_NM_xxx_Generic, ITCF_SINT)
+
 
 const Enum2Val_st _e2v_TTM_xxx[] = // tooltip window messages
 {
@@ -437,20 +405,14 @@ const Enum2Val_st _e2v_TTM_xxx[] = // tooltip window messages
 	ITC_NAMEPAIR(TTM_POPUP), //               (WM_USER + 34)
 	ITC_NAMEPAIR(TTM_GETTITLE), //            (WM_USER + 35) // wParam = 0, lParam = TTGETTITLE*
 };
-const CInterpretConst& TTM_xxx_WM_xxx()
-{
-	static const CInterpretConst sobj(
-		new Enum2Val_merge(
-			_e2v_TTM_xxx, ARRAYSIZE(_e2v_TTM_xxx),
-			_e2v_WM_xxx, N_e2v_WM_xxx,
-			nullptr, 0
+ITC_MAKE_OBJECT_NOW(TTM_xxx_WM_xxx,  //[2026-12-11] ITC_MAKE_OBJECT_NOW: MemDust requirement 
+	new Enum2Val_merge(
+		_e2v_TTM_xxx, ARRAYSIZE(_e2v_TTM_xxx),
+		_e2v_WM_xxx, N_e2v_WM_xxx,
+		nullptr, 0
 		)
-		, ITCF_HEX1B
-	);
-	return sobj;
-}
-
-
+	, ITCF_HEX1B
+	)
 
 
 
@@ -467,11 +429,8 @@ const Enum2Val_st _e2v_CDDS_xxx[] = // custom-draw drawstage flags (NMCUSTOMDRAW
 	ITC_NAMEPAIR(CDDS_ITEMPOSTERASE), //      (CDDS_ITEM | CDDS_POSTERASE)
 	ITC_NAMEPAIR(CDDS_SUBITEM), //            0x00020000
 };
-const CInterpretConst& CDDS_xxx()
-{
-	static const CInterpretConst sobj(_e2v_CDDS_xxx, ITCF_HEX1B);
-	return sobj;
-}
+ITC_MAKE_OBJECT(CDDS_xxx, _e2v_CDDS_xxx, ITCF_HEX1B)
+
 
 const SingleBit2Val_st _b2v_CDIS_xxx[] = // custom-draw itemState flags (NMCUSTOMDRAW)
 {
@@ -489,11 +448,7 @@ const SingleBit2Val_st _b2v_CDIS_xxx[] = // custom-draw itemState flags (NMCUSTO
 	ITC_NAMEPAIR(CDIS_OTHERSIDEHOT), //       0x0800
 	ITC_NAMEPAIR(CDIS_DROPHILITED), //        0x1000
 };
-const CInterpretConst& CDIS_xxx()
-{
-	static const CInterpretConst sobj(_b2v_CDIS_xxx, ITCF_HEX2B);
-	return sobj;
-}
+ITC_MAKE_OBJECT(CDIS_xxx, _b2v_CDIS_xxx, ITCF_HEX2B)
 
 
 

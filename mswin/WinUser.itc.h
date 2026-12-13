@@ -7,6 +7,56 @@
 
 namespace itc {
 
+extern const Enum2Val_st _e2v_WM_xxx[];
+extern const int N_e2v_WM_xxx;
+extern const CInterpretConst& WM_xxx();
+
+extern const CInterpretConst& VK_xxx();
+extern const CInterpretConst& LLKHF_xxx();
+
+extern const CInterpretConst& WS_xxx_toplevel();
+extern const CInterpretConst& WS_xxx_childwnd();
+extern const CInterpretConst& WS_EX_xxx();
+
+extern const CInterpretConst& WS_xxx_Static();
+extern const CInterpretConst& WS_xxx_Edit();
+extern const CInterpretConst& WS_xxx_Button();
+extern const CInterpretConst& WS_xxx_ListBox();
+extern const CInterpretConst& WS_xxx_ComboBox();
+
+extern const CInterpretConst& CBN_xxx_ComboBox();
+
+extern const CInterpretConst& HTxxx_HitTest();
+
+extern const CInterpretConst& MK_xxx_mouse();
+
+extern const CInterpretConst& DT_xxx_DrawText();
+
+
+extern const CInterpretConst& DesktopRights();
+extern const CInterpretConst& WinstationRights();
+
+extern const Enum2Val_st _e2v_EM_xxx[];
+extern const int N_e2v_EM_xxx;
+extern const CInterpretConst& EM_xxx(); // Editbox messages (not including RichEdit yet)
+
+extern const Enum2Val_st _e2v_BM_xxx[];
+extern const int N_e2v_BM_xxx;
+extern const CInterpretConst& BM_xxx(); // Button messages
+
+extern const CInterpretConst& DLGC_xxx(); // WM_GETDLGCODE return value
+
+extern const CInterpretConst& SC_xxx_syscmd(); // SC_CLOSE, SC_MINIMIZE etc
+
+} // namespace itc
+
+
+
+//
+// Define some const values that will be shared by other XXX.itc.h .
+//
+namespace itc {
+
 // window style for toplevel window : WS_xxx
 ///////////////////////////////////////////////////////////////////////////
 
@@ -109,45 +159,6 @@ const SingleBit2Val_st _b2v_WS_EX_xxx[] =
 
 	ITC_NAMEPAIR(WS_EX_NOACTIVATE),     // 0x08000000L
 };
-
-extern const Enum2Val_st _e2v_WM_xxx[];
-extern const int N_e2v_WM_xxx;
-extern const CInterpretConst& WM_xxx();
-
-extern const CInterpretConst& VK_xxx();
-extern const CInterpretConst& LLKHF_xxx();
-
-extern const CInterpretConst& WS_xxx_toplevel();
-extern const CInterpretConst& WS_xxx_childwnd();
-extern const CInterpretConst& WS_EX_xxx();
-
-extern const CInterpretConst& WS_xxx_Static();
-extern const CInterpretConst& WS_xxx_Edit();
-extern const CInterpretConst& WS_xxx_Button();
-extern const CInterpretConst& WS_xxx_ListBox();
-extern const CInterpretConst& WS_xxx_ComboBox();
-
-extern const CInterpretConst& CBN_xxx_ComboBox();
-
-extern const CInterpretConst& HTxxx_HitTest();
-
-extern const CInterpretConst& MK_xxx_mouse();
-
-extern const CInterpretConst& DT_xxx_DrawText();
-
-
-extern const CInterpretConst& DesktopRights();
-extern const CInterpretConst& WinstationRights();
-
-extern const Enum2Val_st _e2v_EM_xxx[];
-extern const int N_e2v_EM_xxx;
-extern const CInterpretConst& EM_xxx(); // Editbox messages (not including RichEdit yet)
-
-extern const Enum2Val_st _e2v_BM_xxx[];
-extern const int N_e2v_BM_xxx;
-extern const CInterpretConst& BM_xxx(); // Button messages
-
-extern const CInterpretConst& DLGC_xxx(); // WM_GETDLGCODE return value
 
 
 } // namespace itc
@@ -1304,6 +1315,33 @@ const SingleBit2Val_st _b2v_DLGC_xxx[] =
 };
 const int N_b2v_DLGC_xxx = ARRAY_SIZE(_b2v_DLGC_xxx);
 ITC_MAKE_OBJECT(DLGC_xxx, _b2v_DLGC_xxx, ITCF_HEX1B)
+
+
+const Enum2Val_st _e2v_SC_xxx_syscmd[] =
+{
+	ITC_NAMEPAIR(SC_SIZE        ), // 0xF000
+	ITC_NAMEPAIR(SC_MOVE        ), // 0xF010
+	ITC_NAMEPAIR(SC_MINIMIZE    ), // 0xF020
+	ITC_NAMEPAIR(SC_MAXIMIZE    ), // 0xF030
+	ITC_NAMEPAIR(SC_NEXTWINDOW  ), // 0xF040
+	ITC_NAMEPAIR(SC_PREVWINDOW  ), // 0xF050
+	ITC_NAMEPAIR(SC_CLOSE       ), // 0xF060
+	ITC_NAMEPAIR(SC_VSCROLL     ), // 0xF070
+	ITC_NAMEPAIR(SC_HSCROLL     ), // 0xF080
+	ITC_NAMEPAIR(SC_MOUSEMENU   ), // 0xF090
+	ITC_NAMEPAIR(SC_KEYMENU     ), // 0xF100
+	ITC_NAMEPAIR(SC_ARRANGE     ), // 0xF110
+	ITC_NAMEPAIR(SC_RESTORE     ), // 0xF120
+	ITC_NAMEPAIR(SC_TASKLIST    ), // 0xF130
+	ITC_NAMEPAIR(SC_SCREENSAVE  ), // 0xF140
+	ITC_NAMEPAIR(SC_HOTKEY      ), // 0xF150
+	ITC_NAMEPAIR(SC_DEFAULT     ), // 0xF160
+	ITC_NAMEPAIR(SC_MONITORPOWER), // 0xF170
+	ITC_NAMEPAIR(SC_CONTEXTHELP ), // 0xF180
+	ITC_NAMEPAIR(SC_SEPARATOR   ), // 0xF00F
+};
+const int N_e2v_SC_xxx_syscmd = ARRAY_SIZE(_e2v_SC_xxx_syscmd);
+ITC_MAKE_OBJECT(SC_xxx_syscmd, _e2v_SC_xxx_syscmd, ITCF_HEX2B)
 
 
 } // namespace itc

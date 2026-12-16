@@ -1,7 +1,7 @@
 #ifndef __itc__WinUser_h_
 #define __itc__WinUser_h_
 #define __itc__WinUser_h_created_ 20260223
-#define __itc__WinUser_h_updated_ 20260708
+#define __itc__WinUser_h_updated_ 20261216
 
 #include <InterpretConst.h>
 
@@ -176,7 +176,7 @@ const SingleBit2Val_st _b2v_WS_EX_xxx[] =
 */
 // ++++++++++++++++++ Implementation Below ++++++++++++++++++
 //
-#if defined(WinUser_IMPL) || (defined CHHI_ALL_IMPL && !defined CHHI_ALL_IMPL_HIDE_WinUser) // [IMPL] begin
+#if defined(WinUser_itc_IMPL) || (defined CHHI_ALL_IMPL && !defined CHHI_ALL_IMPL_HIDE_WinUser_itc) // [IMPL] begin
 // [IMPL] //
 // [IMPL] //
 // Include system/OS headers here
@@ -1270,7 +1270,7 @@ const Enum2Val_st _e2v_EM_xxx[] =
 	ITC_NAMEPAIR(EM_GETPASSWORDCHAR     ),  // 0x00D2
 	ITC_NAMEPAIR(EM_SETMARGINS          ),  // 0x00D3
 	ITC_NAMEPAIR(EM_GETMARGINS          ),  // 0x00D4
-	ITC_NAMEPAIR(EM_SETLIMITTEXT        ),  // EM_LIMITTEXT
+//	ITC_NAMEPAIR(EM_SETLIMITTEXT        ),  // EM_LIMITTEXT
 	ITC_NAMEPAIR(EM_GETLIMITTEXT        ),  // 0x00D5
 	ITC_NAMEPAIR(EM_POSFROMCHAR         ),  // 0x00D6
 	ITC_NAMEPAIR(EM_CHARFROMPOS         ),  // 0x00D7
@@ -1278,7 +1278,7 @@ const Enum2Val_st _e2v_EM_xxx[] =
 	ITC_NAMEPAIR(EM_GETIMESTATUS        ),  // 0x00D9
 };
 const int N_e2v_EM_xxx = ARRAY_SIZE(_e2v_EM_xxx);
-ITC_MAKE_OBJECT(EM_xxx, _e2v_WM_xxx, _e2v_EM_xxx, ITCF_HEX2B)
+ITC_MAKE_OBJECT_Enum2Val_merge2(EM_xxx, _e2v_WM_xxx, _e2v_EM_xxx, ITCF_HEX2B)
 
 
 const Enum2Val_st _e2v_BM_xxx[] = 
@@ -1296,7 +1296,7 @@ const Enum2Val_st _e2v_BM_xxx[] =
 #endif
 };
 const int N_e2v_BM_xxx = ARRAY_SIZE(_e2v_BM_xxx);
-ITC_MAKE_OBJECT(BM_xxx, _e2v_WM_xxx, _e2v_BM_xxx, ITCF_HEX2B)
+ITC_MAKE_OBJECT_Enum2Val_merge2(BM_xxx, _e2v_WM_xxx, _e2v_BM_xxx, ITCF_HEX2B)
 
 
 const SingleBit2Val_st _b2v_DLGC_xxx[] =
@@ -1304,7 +1304,7 @@ const SingleBit2Val_st _b2v_DLGC_xxx[] =
 	ITC_NAMEPAIR(DLGC_WANTARROWS), // 0x0001      /* Control wants arrow keys         */
 	ITC_NAMEPAIR(DLGC_WANTTAB), // 0x0002      /* Control wants tab keys           */
 	ITC_NAMEPAIR(DLGC_WANTALLKEYS), // 0x0004      /* Control wants all keys           */
-//	ITC_NAMEPAIR(DLGC_WANTMESSAGE), // 0x0004      /* Pass message to control          */
+//	ITC_NAMEPAIR(DLGC_WANTMESSAGE), // 0x0004      // duplicate of DLGC_WANTALLKEYS
 	ITC_NAMEPAIR(DLGC_HASSETSEL), // 0x0008      /* Understands EM_SETSEL message    */
 	ITC_NAMEPAIR(DLGC_DEFPUSHBUTTON), // 0x0010      /* Default pushbutton               */
 	ITC_NAMEPAIR(DLGC_UNDEFPUSHBUTTON), //  0x0020     /* Non-default pushbutton           */

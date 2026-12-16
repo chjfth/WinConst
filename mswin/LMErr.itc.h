@@ -358,13 +358,9 @@ const Enum2Val_st _e2v_NERR_xxx[] =
 	ITC_NAMEPAIR(NERR_ConnectionInsecure), // NERR_BASE + 618
 	ITC_NAMEPAIR(NERR_ProvisioningBlobUnsupported), // NERR_BASE + 619
 };
-ITC_MAKE_OBJECT(NERR_xxx,
-	new Enum2Val_merge(
-		_e2v_NERR_xxx, ARRAYSIZE(_e2v_NERR_xxx),
-		_e2v_WinError, N_e2v_WinError,
-		nullptr, 0) // this Enum2Val_merge object will not be deleted, by design
-	, ITCF_SINT
-	)
+ITC_MAKE_OBJECT_Enum2Val_merge2(NERR_xxx, _e2v_NERR_xxx, _e2v_WinError, ITCF_SINT)
+// -- [2026-12-16] This requires _e2vWinError[]'s IMPL.
+//    Using CHHI_ALL_IMPL style, this is usually fulfilled.
 
 
 } // namespace itc

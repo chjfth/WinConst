@@ -321,14 +321,7 @@ const Enum2Val_st _e2v_LVN_xxx[]=
 	ITC_NAMEPAIR(LVN_GETEMPTYMARKUP), // -187
 #endif
 };
-ITC_MAKE_OBJECT_NOW(LVN_xxx, //[2026-12-11] ITC_MAKE_OBJECT_NOW: MemDust requirement 
-	new Enum2Val_merge(
-		_e2v_NM_xxx_Generic,  ARRAYSIZE(_e2v_NM_xxx_Generic),
-		_e2v_LVN_xxx, ARRAYSIZE(_e2v_LVN_xxx),
-		nullptr, 0
-		) // this Enum2Val_merge object will not be deleted, by design
-	, ITCF_SINT
-	) // old name NM_xxx_ListView
+ITC_MAKE_OBJECT_Enum2Val_merge2(LVN_xxx, _e2v_NM_xxx_Generic, _e2v_LVN_xxx, ITCF_SINT)
 
 
 // Tooltip, TOOLINFO.uFlags :
@@ -355,7 +348,7 @@ const Enum2Val_st _e2v_TTN_xxx[] =
 	ITC_NAMEPAIR(TTN_POP), //              (TTN_FIRST - 2)
 	ITC_NAMEPAIR(TTN_LINKCLICK), //        (TTN_FIRST - 3)
 };
-ITC_MAKE_OBJECT(TTN_xxx, _e2v_TTN_xxx, _e2v_NM_xxx_Generic, ITCF_SINT)
+ITC_MAKE_OBJECT_Enum2Val_merge2(TTN_xxx, _e2v_TTN_xxx, _e2v_NM_xxx_Generic, ITCF_SINT)
 
 
 const Enum2Val_st _e2v_TTM_xxx[] = // tooltip window messages
@@ -405,15 +398,10 @@ const Enum2Val_st _e2v_TTM_xxx[] = // tooltip window messages
 	ITC_NAMEPAIR(TTM_POPUP), //               (WM_USER + 34)
 	ITC_NAMEPAIR(TTM_GETTITLE), //            (WM_USER + 35) // wParam = 0, lParam = TTGETTITLE*
 };
-ITC_MAKE_OBJECT_NOW(TTM_xxx_WM_xxx,  //[2026-12-11] ITC_MAKE_OBJECT_NOW: MemDust requirement 
-	new Enum2Val_merge(
-		_e2v_TTM_xxx, ARRAYSIZE(_e2v_TTM_xxx),
-		_e2v_WM_xxx, N_e2v_WM_xxx,
-		nullptr, 0
-		)
-	, ITCF_HEX1B
-	)
-
+ITC_MAKE_OBJECT_Enum2Val_merge(TTM_xxx_WM_xxx, ITCF_HEX1B,
+	_e2v_TTM_xxx, ARRAYSIZE(_e2v_TTM_xxx),
+	_e2v_WM_xxx, N_e2v_WM_xxx,
+	nullptr, 0)
 
 
 const Enum2Val_st _e2v_CDDS_xxx[] = // custom-draw drawstage flags (NMCUSTOMDRAW)
